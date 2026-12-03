@@ -1,6 +1,7 @@
 FOR FLASHING OPENWRT AND REVERTING TO STOCK!
 
 DO NOT FLASH ON V2 SINCE IT DOES NOT HAVE CFE!!!!
+
 Download the firmware file from here.
 Rename it to "ArcherC2300v1_tp_recovery"
 If your PC has file format or whatever it is called turned off, do not add.bin as the bootloader will not accept it.
@@ -16,6 +17,8 @@ Tftpd64 will start the transfer. Once it is done, you are successfully in OpenWR
 Next to enter OpenWRT, type 192.168.1.1
 Log into OpenWRT with root, then password root.
 Now you have wireless freedom and garbage range!
+Note: Skyworks FEM fix is there in 2.4ghz build, not current build.
+If flashing 2.4ghz build, download the config archive from here only and in OpenWRT, go to to "System" dropdown, click on Backup / Flash firmware. In the Restore tab, click on Upload Archive, browse to where the file is and upload it. (Some fixes may have already been applied to your router as the FEM fix was for routers which came with broken tp_data calibration.)
 To revert back to stock, use the mtd functiom in the SSH terminal.
 To log in, type ssh root@192.168.1.1
 It will ask you for a fingerprint thingy or whatever.
