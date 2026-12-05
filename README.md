@@ -16,8 +16,8 @@ Next, while it is off, press and hold the Reset pin button and turn on the route
 Tftpd64 will start the transfer. Once it is done, you are successfully in OpenWRT!
 Next to enter OpenWRT, type 192.168.1.1
 Log into OpenWRT with root, then password root.
-Now you have wireless freedom and garbage range! (Note: 5ghz Skyworks FEM fix is now implemented in the main non 2.4ghz file so no more garbage range.
-Note: Skyworks FEM fix is not there in 2.4ghz build, but you can add it using the config file.
+Now you have wireless freedom and garbage range! (Note: 5ghz Skyworks FEM fix is now implemented in the main non 2.4ghz file so no more garbage range.)
+Note: Skyworks FEM fix is not there in 2.4ghz build, but you can add it using the config file. (This is the new file but I was too lazy to implement the FEM fix in the .bin itself)
 If flashing 2.4ghz build, download the config archive from here only and in OpenWRT, go to to "System" dropdown, click on Backup / Flash firmware. In the Restore tab, click on Upload Archive, browse to where the file is and upload it. (Some fixes may have already been applied to your router as the FEM fix was for routers which came with broken tp_data calibration.)
 To revert back to stock, use the mtd functiom in the SSH terminal.
 To log in, type ssh root@192.168.1.1
