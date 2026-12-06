@@ -2,6 +2,8 @@ FOR FLASHING OPENWRT AND REVERTING TO STOCK!
 
 DO NOT FLASH ON V2 SINCE IT DOES NOT HAVE CFE!!!!
 
+This repository is old so go ahead to the all new repository: 
+
 Download the firmware file from here.
 Rename it to "ArcherC2300v1_tp_recovery"
 If your PC has file format or whatever it is called turned off, do not add.bin as the bootloader will not accept it.
